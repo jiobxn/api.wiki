@@ -24,7 +24,7 @@
 | ["getProductDetails"](https://github.com/gogetssl/api/wiki/getProductDetails) | 获取产品详细信息 |
 | ["getProductPrice"](https://github.com/gogetssl/api/wiki/getProductPrice) | 获得产品价格 |
 | ["getUserAgreement"](https://github.com/gogetssl/api/wiki/getUserAgreement) | 获取用户协议 |
-| ["getWebservers"](https://github.com/gogetssl/api/wiki/getWebservers) | 获取web服务器 |
+| ["getWebservers"](https://github.com/gogetssl/api/wiki/getWebservers) | 获取web服务器 | Comodo/GGSSL: 1; Geotrust/Symantec/Thawte/RapidSSL: 2
 | ["generateCSR"](https://github.com/gogetssl/api/wiki/generateCSR) | 生成CSR |
 | ["reissueSSLOrder"](https://github.com/gogetssl/api/wiki/reIssueSSLOrder) | 补发SSL订单 |
 | ["revalidate"](https://github.com/gogetssl/api/wiki/Revalidate) | 重新验证 |
